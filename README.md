@@ -1,10 +1,68 @@
-<img width="325" height="256" alt="image" src="https://github.com/user-attachments/assets/885a6a68-b0b0-4d80-b1ba-f3e6039ef690" />
-<img width="349" height="178" alt="image" src="https://github.com/user-attachments/assets/e659fa67-9680-47c0-b3f8-317f5b47eb4a" />
-<img width="328" height="141" alt="image" src="https://github.com/user-attachments/assets/d4e41c04-b950-4fe0-9fa6-26b17ccc291d" />
-<img width="288" height="145" alt="image" src="https://github.com/user-attachments/assets/262956a7-0753-463c-a078-71486a195851" />
-<img width="384" height="145" alt="image" src="https://github.com/user-attachments/assets/aa587457-8c12-4d3a-8c9d-4d04cee26538" />
-<img width="515" height="122" alt="image" src="https://github.com/user-attachments/assets/2c277e48-76a5-4e36-b5ca-c07a10394e87" />
-<img width="288" height="99" alt="image" src="https://github.com/user-attachments/assets/88500e5c-b30d-4572-a935-b9be898b6330" />
-<img width="304" height="137" alt="image" src="https://github.com/user-attachments/assets/89ab0351-6a72-4961-bd31-85dd9151e674" />
-<img width="353" height="102" alt="image" src="https://github.com/user-attachments/assets/bb487580-3056-4209-a45c-530ae63f2887" />
-<img width="462" height="133" alt="image" src="https://github.com/user-attachments/assets/e9861e75-2947-40b0-b75f-a8cb254c7932" />
+📚 Library Management System
+
+A simple Library Management System developed using Java.
+This project manages books and members efficiently using in-memory data structures.
+
+🚀 Project Overview
+
+The Library Management System is a console-based application that allows users to:
+
+Add new books
+
+Register library members
+
+Borrow books
+
+Return books
+
+View available books
+
+This project is designed to demonstrate Object-Oriented Programming (OOP) concepts in Java.
+
+🛠️ Technologies Used
+
+Java
+
+OOP Concepts (Encapsulation, Abstraction, Classes & Objects)
+
+Collections (ArrayList / HashMap)
+
+📌 Features
+1️⃣ Add Book
+
+Add a new book with:
+
+Book ID (Unique)
+
+Title
+
+Author
+
+Number of Copies
+
+2️⃣ Register Member
+
+Register a new member with:
+
+Member ID (Unique)
+
+Member Name
+
+3️⃣ Borrow Book
+
+Member can borrow a book if copies are available.
+
+4️⃣ Return Book
+
+Member can return borrowed books.
+
+5️⃣ View Books
+
+Display all books with availability status.
+<img width="465" height="615" alt="image" src="https://github.com/user-attachments/assets/cfded1b1-8f0f-4646-bb23-5465c1924fbe" />
+<img width="437" height="576" alt="image" src="https://github.com/user-attachments/assets/87ab1c59-1b55-4864-a8b0-dbf59e570a80" />
+<img width="437" height="509" alt="image" src="https://github.com/user-attachments/assets/258ddeab-18ce-497e-9e2f-0f0adce59c69" />
+<img width="469" height="779" alt="image" src="https://github.com/user-attachments/assets/2d6fb86e-096e-400e-b26d-02d5a6fa1cde" />
+
+
+
